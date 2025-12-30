@@ -1,0 +1,70 @@
+{
+  "phones": [
+    {
+      "id": "iphone15",
+      "name": "iPhone 15",
+      "brand": "Apple",
+      "price": 79900,
+      "currency": "INR",
+      "image": "https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/iphone-15-finish-select-202309-6-1inch-pink?wid=5120&hei=2880&fmt=webp&qlt=70&.v=1692923779972",
+      "specs": {
+        "ram": "6GB",
+        "storage": "128GB",
+        "screen_size": "6.1 inch",
+        "os": "iOS",
+        "camera": "48MP",
+        "battery": "3349mAh",
+        "processor": "A16 Bionic"
+      },
+      "pros": ["Excellent camera quality", "Premium build", "Long software support"],
+      "cons": ["Expensive", "No fast charging included", "Limited customization"],
+      "category": "flagship",
+      "buy_link": "https://www.apple.com/in/iphone-15/"
+    },
+    {
+      "id": "pixel7a",
+      "name": "Google Pixel 7a",
+      "brand": "Google",
+      "price": 43999,
+      "currency": "INR",
+      "image": "https://lh3.googleusercontent.com/yJW8wLnKmU8JnlqtVZqz8Z8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr8Zr",
+      "specs": {
+        "ram": "8GB",
+        "storage": "128GB",
+        "screen_size": "6.1 inch",
+        "os": "Android",
+        "camera": "64MP",
+        "battery": "4385mAh",
+        "processor": "Google Tensor G2"
+      },
+      "pros": ["Pure Android experience", "Great camera AI", "Regular updates"],
+      "cons": ["Average battery life", "No wireless charging", "Limited availability"],
+      "category": "mid-range",
+      "buy_link": "https://store.google.com/product/pixel_7a"
+    }
+  ],
+  "laptops": [
+    {
+      "id": "macbookair15",
+      "name": "MacBook Air 15-inch",
+      "brand": "Apple",
+      "price": 134900,
+      "currency": "INR",
+      "image": "https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/macbook-air-15-midnight-select-202306?wid=904&hei=840&fmt=jpeg&qlt=90&.v=1684340990322",
+      "specs": {
+        "ram": "8GB",
+        "storage": "256GB SSD",
+        "screen_size": "15.3 inch",
+        "os": "macOS",
+        "processor": "Apple M2",
+        "graphics": "10-core GPU",
+        "battery": "18 hours",
+        "weight": "1.51kg"
+      },
+      "pros": ["Excellent battery life", "Silent operation", "Premium build quality"],
+      "cons": ["Expensive", "Limited ports", "No touchscreen"],
+      "category": "ultrabook",
+      "buy_link": "https://www.apple.com/in/macbook-air-15/"
+    }
+  ]
+}
